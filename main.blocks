@@ -1,0 +1,52 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable type="KIND_SpriteKind" id="Ew(-;Q}M1DkZ{/uHpH#Y">Player</variable><variable type="KIND_SpriteKind" id="!_@HUD$YQfxxAYfpqh6q">Projectile</variable><variable type="KIND_SpriteKind" id=";BglNC:-/2cDR[VPJs5l">Food</variable><variable type="KIND_SpriteKind" id="XDa/_-/I$n+_UPGR=`J$">Enemy</variable><variable id="xi/%Ro}0f}F*g6$H{P8a">mySprite</variable><variable id="BIb^@~Mg^._$~r!7L=u|">tee</variable><variable id=".B96K0h`y`dOd;d1=_3H">mySprite2</variable><variable id="YsRNN3}.@Y{}#PrF|-!Y">projectile</variable></variables><block type="pxt-on-start" id="om4i_7,I0?b[VE$#0m77" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="f:3yL{tYJS^UAR.S.=]Q"><field name="VAR" id="xi/%Ro}0f}F*g6$H{P8a">mySprite</field><value name="VALUE"><shadow type="math_number" id="p[t`fU(h!vvaf{Z~NDa}"><field name="NUM">0</field></shadow><block type="spritescreate" id="PT@^@90|]zy}`2)dwiPw"><value name="img"><shadow type="screen_image_picker" id="2x676mYh,M$,|0OEQ$^o"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . 2 2 2 . . . . . . . 
+. . . . . 2 2 . 2 2 . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="*#1avN6$]J6NNA)58R:C"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="game_control_sprite" id=":N_zzR:]B.pM6!|}%U$c"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="2" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="AY)7)Cd/J[;LEc]4A=:m"><field name="VAR" id="xi/%Ro}0f}F*g6$H{P8a">mySprite</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="pFQ)dci}~{17{)g*]t,_"><field name="speed">100</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="Z:?AKHi8h)xPu_F=fA5."><field name="speed">100</field></shadow><block type="hudScore" id="^heIUYOUA~Dg2W=RqWXy"></block></value><next><block type="variables_change" id="W3|NwYxH-@1ZsH|5lCRe"><field name="VAR" id="BIb^@~Mg^._$~r!7L=u|">tee</field><value name="VALUE"><shadow type="math_number" id="*@2PDSq`t1NVE*0+-rTW"><field name="NUM">1000</field></shadow></value><next><block type="music_playable_play" id=")u8j)|56y@0F|P]^U@1p"><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="music_song_field_editor" id="ZhjF+U_t{!#7CJ=T(u(}"><field name="song">hex`00780004080200`</field><data>{"commentRefs":[],"fieldData":{"song":null}}</data></shadow><block type="music_song_field_editor" id="Q)RTO9G|Is6(s*z:U@dU"><field name="song">hex`0078000408080100001c00010a006400f40164000004000000000000000000000000000500000408010000040002202904000800012508000c0004191d222a0c001000012710001400012214001800031d202a18001c0001251c00200001272000240002222a28002c0003191e2a300034000320272a38003c00031e242748004c00051b2024272a5000540002242a54005800021e2558005c0001275c006000061b202425272964006800031d242770007400031d202778007c00011d800084000124840088000124900094000b191b1d1e2022242527292a98009c000b191b1d1e2022242527292a9c00a00002272aa400a8000322272ab000b400021d25b800bc000124c000c400012cc400c800021b24cc00d0000122d000d4000129d800dc00021e27dc00e000011ee800ec000124`</field><data>{"commentRefs":[],"fieldData":{"song":null}}</data></block></value></block></next></block></next></block></next></block></statement></block><block type="keyonevent" id="/[6[|=)PC~um5U3i)XYd" x="-11" y="320"><field name="button">controller.A</field><field name="event">ControllerButtonEvent.Pressed</field><statement name="HANDLER"><block type="variables_set" id="H7F?fHo$.CybMDySv~OZ"><field name="VAR" id="BIb^@~Mg^._$~r!7L=u|">tee</field><value name="VALUE"><shadow type="math_number" id="-vJ~`=h@ci5?81{MQMzV"><field name="NUM">0</field></shadow><block type="spritescreateprojectilefromsprite" id="X4rN`B0VLBV#;;[b?)aw"><value name="img"><shadow type="screen_image_picker" id="ioPHmOjO6F8|+88$?lcw"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow><block type="screen_image_picker" id="7fj/Lf12nSVIrhs(q(do"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . 3 3 . . . . . 
+. . . . 3 3 3 3 3 3 3 . . . . . 
+. . . . . 3 3 3 3 . . . . . . . 
+. . . . . 3 . . 3 . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></block></value><value name="sprite"><block type="variables_get" id="CQEopUJ*cLZl!Im#+%=8"><field name="VAR" id="xi/%Ro}0f}F*g6$H{P8a">mySprite</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="I9gKWyG^}PQ8HJM5pZy?"><field name="speed">50</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="Q*oyP9QNWgiaV0Q{+K/!"><field name="speed">50</field></shadow></value></block></value></block></statement></block><block type="math_op3" id="RR^wc/L9Aw;CRGuZJM@s" disabled-reasons="ORPHANED_BLOCK,MANUALLY_DISABLED" x="339" y="480"><value name="x"><shadow type="math_number" id="4ugH7NkAh);zD:[mXoSp" disabled-reasons="MANUALLY_DISABLED"><field name="NUM">0</field></shadow></value></block></xml>
